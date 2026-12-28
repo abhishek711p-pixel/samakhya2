@@ -10,7 +10,8 @@ function Hero() {
   useEffect(() => {
     let alive = true, destroy: (() => void) | undefined, setP: ((p: number) => void) | undefined;
     const host = stage.current!;
-    import('../hero3d').then(({startHero}) => {
+    const idle = (cb: () => void) => ('requestIdleCallback' in window ? requestIdleCallback(cb, {timeout: 900}) : setTimeout(cb, 200));
+    idle(() => import('../hero3d').then(({startHero}) => {
       if (!alive) return;
       const h = startHero(host, reduced);
       if (!h) return host.classList.add('flat');
@@ -18,7 +19,7 @@ function Hero() {
       destroy = h.destroy;
       setP = h.setProgress;
       onScroll();
-    });
+    }));
     const onScroll = () => {
       const r = hero.current!.getBoundingClientRect();
       const p = Math.min(1, Math.max(0, -r.top / (r.height * 0.7)));
@@ -235,7 +236,7 @@ function ServiceDeck() {
                 </a>
               </div>
               <div className="dcard-img">
-                <img src={details[k].images[0]} alt="" loading="lazy" />
+                <img src={details[k].images[0]} alt="" loading="lazy" decoding="async" />
               </div>
             </article>
           ))}
@@ -285,7 +286,7 @@ function Tiles({group, limit}: {group: Group; limit?: number}) {
       {groups[group].slice(0, limit).map(k => (
         <a className="tile" href={k} key={k} data-tilt>
           <span className="tile-img">
-            <img src={details[k].images.at(-1)} alt="" loading="lazy" />
+            <img src={details[k].images.at(-1)} alt="" loading="lazy" decoding="async" />
           </span>
           <span className="tile-body">
             <span className="tile-title">{details[k].title}</span>
@@ -338,7 +339,7 @@ function PartnerBand() {
           {partners.map((pt, i) => (
             <a className={`pnode pnode-${i}`} href={pt.href} target="_blank" rel="noopener" key={pt.name}>
               <span className="pnode-plate">
-                <img src={pt.logo} alt="" loading="lazy" />
+                <img src={pt.logo} alt="" loading="lazy" decoding="async" />
               </span>
               <strong>{pt.name}</strong>
               <span className="pnode-text">{pt.text}</span>
