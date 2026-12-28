@@ -1,0 +1,71 @@
+{
+  "pages": 28,
+  "assets": 56,
+  "errors": [
+    [
+      "https://samkhyatec.com/images/Services/BPO_Services Staffing.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/bpo.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/training.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/Sap analytics_logo.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/consulting.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/human-resources.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/sap ecc.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/product-development.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/SAP Fiori1.jpg",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Training and Hire.jpg",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Home Services/hired.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/sap ecc1.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/SAP Fiori.jpg",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Expertise/Sap analytics.png",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/Services/Train and Deploy.jpg",
+      "curl: (3) URL rejected: Malformed input to a URL function\n"
+    ],
+    [
+      "https://samkhyatec.com/images/FavIcon.png",
+      "curl: (22) The requested URL returned error: 404\n"
+    ]
+  ],
+  "remaining": 0
+}

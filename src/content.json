@@ -1,0 +1,332 @@
+{
+ "groups": {
+  "expertise": [
+   "/sap-hana.html",
+   "/sap-fiori.html",
+   "/sap-cloud-platform.html",
+   "/sap-mobility.html",
+   "/mobile-infrastructure.html",
+   "/sap-ecc.html",
+   "/sap-hana-analytics.html"
+  ],
+  "services": [
+   "/consulting-and-support.html",
+   "/product-development-engineering.html",
+   "/bpo-services.html",
+   "/staffing.html",
+   "/corporate-training.html",
+   "/hire-train-and-deploy.html"
+  ],
+  "insights": [
+   "/artificial-intelligence.html",
+   "/blockchain.html",
+   "/cybersecurity.html",
+   "/cloud-computing.html"
+  ]
+ },
+ "pages": {
+  "/sap-hana.html": {
+   "group": "expertise",
+   "title": "SAP S/4HANA",
+   "images": [
+    "/legacy/images/Expertise/S4HANA-logo.jpg",
+    "/legacy/images/Expertise/SAPHana.png"
+   ],
+   "body": [
+    "SAP S/4HANA is a future-ready enterprise resource planning (ERP) system with built-in intelligent technologies, including AI, machine learning, and advanced analytics. It transforms business processes with intelligent automation and runs on SAP HANA – a market-leading in-memory database that offers real-time processing speeds and a dramatically simplified data model.",
+    "Smart enterprises are transforming their operations with the in-memory computing and digital-enabling power of SAP S/4HANA. SAP S/4HANA is built on the SAP HANA® business data platform. Available for on-premises, cloud, or hybrid deployments, SAP S/4HANA leverages the power of SAP HANA. So you can manage and analyze vast data volumes in real time. And optimize your core processes – from finance and human resources to supply chain management and product lifecycle management."
+   ],
+   "list": [],
+   "summary": "SAP S/4HANA is a future-ready enterprise resource planning (ERP) system with built-in intelligent technologies, including AI, machine learning, and advanced analytics."
+  },
+  "/sap-fiori.html": {
+   "group": "expertise",
+   "title": "SAP Fiori",
+   "images": [
+    "/legacy/images/Expertise/SAP Fiori.jpg",
+    "/legacy/images/Expertise/SAP Fiori1.jpg"
+   ],
+   "body": [
+    "SAP Fiori is a design language and user experience approach developed by SAP for use by SAP, its customers and its partners in business applications. The SAP Fiori design language is used in SAP applications, including the S/4HANA and C/4HANA suites, SAP Analytics Cloud, SAP Data Hub, SAP Ariba and others. Applications that use the Fiori design language are often called Fiori applications or Fiori user interfaces (UIs).",
+    "SAP Fiori designs can be implemented using almost any technology, though SAP provides Fiori-compliant UI libraries in its SAPUI5 JavaScript library, as well as the SAP Cloud Platform software development kit (SDK) for iOS and SAP Cloud Platform SDK for Android. The Fiori design guidelines provide guidance on implementing UIs that adhere to the priorities of the Fiori design language. The goal of the Fiori design guidelines is to guide designers and developers in creating applications that are recognizable to users as Fiori applications and that behave in a consistent and predictable way.",
+    "The guidelines define shared services like search, the Fiori Launchpad and message handling that may or may not appear in specific applications. They also define characteristics that are common to all applications like theme, look and feel, and behavior of common controls like buttons, tables and tiles."
+   ],
+   "list": [],
+   "summary": "SAP Fiori is a design language and user experience approach developed by SAP for use by SAP, its customers and its partners in business applications."
+  },
+  "/sap-cloud-platform.html": {
+   "group": "expertise",
+   "title": "SAP Cloud Platform",
+   "images": [
+    "/legacy/images/Expertise/SAP-Cloud-Platform.png",
+    "/legacy/images/Expertise/Hana-Cloud-Platform.png"
+   ],
+   "body": [
+    "SAP Cloud Platform is an integration and extension platform built for the Intelligent Enterprise that enables you to connect your landscape and create application extensions that focus on your business needs. SAP Cloud Platform provides comprehensive application development services and capabilities that let you develop new cloud applications, extend existing on-premise and cloud solutions, and integrate business applications in the cloud. SAP Cloud Platform is SAP's innovative cloud development and deployment platform running on multiple cloud infrastructure providers. The multi-cloud foundation supports multiple environments, such as Cloud Foundry, ABAP, and Kyma, as well as multiple different regions, and a broad choice of programming languages.",
+    "The central point of entry to the SAP Cloud Platform is the cockpit, where you can access your accounts and applications and manage all activities associated with them. Regions are provided either by SAP or by our Infrastructure-as-a-Service (IaaS) partners Amazon Web Services (AWS), Microsoft Azure, Google Cloud Platform (GCP), and Alibaba Cloud. The third-party region providers operate the infrastructure layer of the regions, whereas SAP operates the platform layer and Cloud Foundry."
+   ],
+   "list": [],
+   "summary": "SAP Cloud Platform is an integration and extension platform built for the Intelligent Enterprise that enables you to connect your landscape and create application extensions that focus on your business needs."
+  },
+  "/sap-mobility.html": {
+   "group": "expertise",
+   "title": "SAP Mobility",
+   "images": [
+    "/legacy/images/Expertise/SAP-mobility.png",
+    "/legacy/images/Expertise/SAP-mobility1.png"
+   ],
+   "body": [
+    "Transform your organization. Give your employees secure mobile access to the information and systems they need most – anytime, anywhere, and on any device – with SAP mobile solutions. Leverage a wide range of mobile apps and underlying infrastructure, and get ready to outmaneuver the competition at every turn – no matter what the size of your business.",
+    "The Sybase Unwired Platform is a mobile enterprise application platform that enables enterprise developers to simply and quickly develop applications that connect business data to mobile workers on any device. Built on proven, industry-leading technology, the Sybase Unwired Platform addresses the difficult mobile challenge of creating and managing multiple mobile applications that securely connect a variety of heterogeneous back-end data sources to all major device types. As the enterprise landscape becomes increasingly complex, Sybase Unwired Platform enables enterprises to embrace mobility across the entire organization through the use of a consistent, but highly adaptable, development platform."
+   ],
+   "list": [],
+   "summary": "Transform your organization. Give your employees secure mobile access to the information and systems they need most – anytime, anywhere, and on any device – with SAP mobile solutions."
+  },
+  "/mobile-infrastructure.html": {
+   "group": "expertise",
+   "title": "Mobile Infrastructure",
+   "images": [
+    "/legacy/images/Expertise/mob-infra.png",
+    "/legacy/images/Expertise/mob-infra1.jpg"
+   ],
+   "body": [
+    "The mobile Internet promises interesting, easy-to-use, high-performance services that pull in new subscribers while making lots of money for mobile operators. Most of the news in the past year has focused on new mobile PDAs and handsets, corporate applications, and spectrum licenses, but in moving to a data-optimized network from a system that was built for voice, mobile operators and their network engineers will also have to deal with a whole new set of infrastructure technologies.",
+    "Granted, infrastructure isn’t as sexy as a new Stinger phone, but none of the new phones will be worth anything unless wireless carriers make the right infrastructure choices. In the end, it’s the infrastructure that delivers the services and the revenue."
+   ],
+   "list": [],
+   "summary": "The mobile Internet promises interesting, easy-to-use, high-performance services that pull in new subscribers while making lots of money for mobile operators."
+  },
+  "/sap-ecc.html": {
+   "group": "expertise",
+   "title": "SAP ECC",
+   "images": [
+    "/legacy/images/Expertise/sap ecc.png",
+    "/legacy/images/Expertise/sap ecc1.png"
+   ],
+   "body": [
+    "SAP ECC stands for SAP ERP Central Component. It’s also known as SAP ERP. It’s one of SAP legacy applications that originally designed to operate on a third-party database such as Oracle and IBM DB2. SAP ECC is the system that most companies have and are familiar with because it includes the more commonly used modules such as financials, human resources (HR), warehousing, and logistics.",
+    "SAP ECC also has modules such as Production Planning, Materials Management, and Plant Maintenance for manufacturers. SAP ECC is the core product within SAP Business Suite and should not be confused with SAP Business Suite. SAP Business Suite goes beyond the foundational modules and supports specialized or complex functions such as supply chain management (SCM) and customer relationship management (CRM). Similar to SAP ECC, SAP Business Suite can run on a third-party database such as MSSQL, IBM DB2, and SAP HANA."
+   ],
+   "list": [],
+   "summary": "SAP ECC stands for SAP ERP Central Component. It’s also known as SAP ERP."
+  },
+  "/sap-hana-analytics.html": {
+   "group": "expertise",
+   "title": "SAP HANA Analytics",
+   "images": [
+    "/legacy/images/Expertise/Sap analytics_logo.png",
+    "/legacy/images/Expertise/Sap analytics.png"
+   ],
+   "body": [
+    "Analytic View is in the form of Star schema, wherein we join one Fact table to multiple Dimension tables. Analytic views use real power of SAP HANA to perform complex calculations and aggregate functions by joining tables in form of star schema and by executing Star schema queries. In the previous post about Data Warehousing with SAP we focused on the single source of truth quest that started some 30 years ago.",
+    "In this post, our concern is what to do with it: reporting, analysis, analytics, data mining, and machine learning. As with data warehousing, companies who pioneered these technologies and who were once listed as leaders on Gartner’s Magic Quadrant have for the most part been acquired. The Canadian reporting giant Crystal Reports merged with the French business intelligence specialist Business Objects in 2003 and a little later folded into SAP (2008). For data mining and statistics technologies, SAP acquired KXEN in 2013. Similar purchases were made by IBM with Cognos in 2008 and SPSS one year later, both software veterans: Statistical Package for the Social Sciences was founded in 1968 and Cognos in 1969 (again from Canada).",
+    "Although often used interchangeably, the terms analysis and analytics have different meanings. For some analytics references systematic analysis, i.e. a scientific approach to analysis. Others define analysis as looking backward, explaining the past, whereas analytics looks ahead and explores potential future events. See What is the Difference Between Analysis and Analytics? for an argument. See also the Gartner Glossary on Analytics for a definition of the term as used in the industry today. Although in the SAP product portfolio we encounter both SAP Predictive Analytics and the SAP HANA Predictive Analysis Library (PAL) and SAP HANA Text Analysis as part of the SAP HANA advanced analytics solutions, in this blog we will follow the above-mentioned distinction: analysis explains, analytics predicts."
+   ],
+   "list": [],
+   "summary": "Analytic View is in the form of Star schema, wherein we join one Fact table to multiple Dimension tables. Analytic views use real power of SAP HANA to perform complex calculations and aggregate functions by joining tables in form of star schema and by executing Star schema queries."
+  },
+  "/consulting-and-support.html": {
+   "group": "services",
+   "title": "Consulting & Support",
+   "images": [
+    "/legacy/images/Services/Consulting-Support.jpg"
+   ],
+   "body": [
+    "Our management consulting services focus on our clients' most critical issues and opportunities: strategy, marketing, organization, operations, technology, transformation, digital, advanced analytics, corporate finance, mergers & acquisitions and sustainability across all industries and geographies. We bring deep, functional expertise, but are known for our holistic perspective: we capture value across boundaries and between the silos of any organization.",
+    "We offer a wide variety of service consulting for Support, eService, Field Service and Professional Services operations for technology companies. We have helped industry leading service and support operations enhance operational efficiency and drive world class levels of performance, while improving customer satisfaction and loyalty. We leverage our enormous base of experience, wealth of best practice resources, and the latest quality management techniques to provide you with high-value services and deliverables that will improve your business",
+    "As veterans in the technology support industry, we understand the value of strategically aligned service operations, clear management analysis and practical implementation techniques that yield measurable return on investment. Our highly regarded consulting services can help you address a wide variety of business challenges. Our team of executive level service professionals, each has over twenty or more years of industry experience covering Support, eService, Field and Professional Service operations.",
+    "Our management consultants are experts at helping your organization manage the rapid change and complexities inherent to technology service and support operations. They have spent their careers running service operations and solving the complex problems that challenge the industry."
+   ],
+   "list": [],
+   "summary": "Our management consulting services focus on our clients' most critical issues and opportunities: strategy, marketing, organization, operations, technology, transformation, digital, advanced analytics, corporate finance, mergers & acquisitions and sustainability across all industries and geographies."
+  },
+  "/product-development-engineering.html": {
+   "group": "services",
+   "title": "Product Development & Engineering",
+   "images": [
+    "/legacy/images/Services/Product-Development.jpg"
+   ],
+   "body": [
+    "Product development helps in aligning the company's business strategies with its products, as it involves methods and practices that help reduce risks and uncertainties associated with products being envisioned. Our software product development team believes in providing high-quality product development services.",
+    "We follow a highly collaborative approach to develop software products. We provide innovative ideas, keep pace with customers' expectations, and incorporate new architecture and technologies to offer software product development benefits to our clients. Our greatest strength is to adapt to the changing business requirements and deliver optimum quality. Product engineers usually get involved after this marketing research has been performed. Their clients typically have an idea in mind already and at least have a general sense of what their customers want in a product. It’s the engineer’s job to determine the best course of action to design, prototype, test, and manufacture that product, so it reaches customers and does what’s expected of it.",
+    "However, product developers care about all of these details too. To design an effective product, you need team members who can consider marketability and other big picture factors as well as engineers who understand the practical considerations involved. Product engineering and product development work in tandem to create marketable products that are as functional and cost-effective as they are engaging to customers. Without product engineering, the entire product development process comes to a screeching halt.",
+    "It’s one thing to have an idea for a new product and a promising marketing strategy—you also need a well-crafted product to back it up."
+   ],
+   "list": [],
+   "summary": "Product development helps in aligning the company's business strategies with its products, as it involves methods and practices that help reduce risks and uncertainties associated with products being envisioned."
+  },
+  "/bpo-services.html": {
+   "group": "services",
+   "title": "BPO Services",
+   "images": [
+    "/legacy/images/Services/BPO_Services Staffing.png"
+   ],
+   "body": [
+    "Our team of experts work as strategic partners with organizations to design customized service delivery models increasing labor and process efficiencies, stabilize work outcomes, increase employee engagement and mitigate operational risks. We serve in a consultative and collaborative partnership with organizations to tailor each solution to meet each client’s specific needs. We are ready with a team of experts and solutions allowing you to focus on growing your company business goals. Our Customer Technical Support Services provide excellence on the first call and supported by our Response Tracking System for quality review.",
+    "We look for both technical solutions and services. We have a team of well-trained and experienced representatives to provide your customers ideal technical support round the clock (24X7) using the Web, Email, Chat or Voice. Good customer service is our primary objective. We have proven track record in serving our clients with Customer Relationship Management (CRM) programs that brings you the results you expect.",
+    "Our Customer Support Service Outsourcing includes customized solutions, right sourcing and continuous training. Business Process Outsourcing Services, which guarantee reduction in cost and enhanced quality. As one of the best BPO Service providers, we provide proactive support with respect to Help Desk Management. Our Help Desk Experts provide Customer Services that include Help Desk, External Customer Support, Products, Services and Operations Support, Problem Tracking, Request Tracking, and Support Resource Management. We also offer IT Support Services that include Internal Help Desk, Internal Employee Support, Internal Action Request Automation, Request Tracking and Project Support Management."
+   ],
+   "list": [],
+   "summary": "Our team of experts work as strategic partners with organizations to design customized service delivery models increasing labor and process efficiencies, stabilize work outcomes, increase employee engagement and mitigate operational risks."
+  },
+  "/staffing.html": {
+   "group": "services",
+   "title": "Staffing Services",
+   "images": [
+    "/legacy/images/Services/Staffing.png"
+   ],
+   "body": [
+    "We understand, define, and solve specific staffing needs, thus allowing small and large organisations the time and freedom to focus on their core business. With Samkhya as your consulting partner, you can easily meet your short-term and long-term business objectives. Once we thoroughly understand your staffing requirements, we will be able to provide you the right people with the right skill set, attitude, and commitment that will help propel your organisation toward success.",
+    "We’re also especially proficient in quickly meeting the offshore requirements of clients who need highly skilled professionals to be deployed in different locations across the world in order to execute projects with tight deadlines.",
+    "Take any successful business and you will find that it is powered by a strong workforce of committed and dedicated employees. Let us help you procure a winning team that will improve productivity, and increase revenues. Our strong presence, nationally and internationally, helps ensure that we can find the perfect resources you need in any market where you do business. Let us be your partner in success."
+   ],
+   "list": [
+    "IT staffing",
+    "Accounting, financial, and managerial staffing",
+    "Recruitment process outsourcing",
+    "Technical and industrial staffing",
+    "Offshore requirements"
+   ],
+   "summary": "We understand, define, and solve specific staffing needs, thus allowing small and large organisations the time and freedom to focus on their core business."
+  },
+  "/corporate-training.html": {
+   "group": "services",
+   "title": "Corporate Trainings",
+   "images": [
+    "/legacy/images/Services/Training and Hire.jpg"
+   ],
+   "body": [
+    "Training is the process of getting learners up to speed with new responsibilities and familiar with company culture. Like any learning experience, onboarding is a journey, not a one-time event. Onboarding prepares new employees to become productive quickly and reinforce the decision to join the organization. Dynamic learning experiences to connect early on with employees and build confidence to ensure a greater contribution.",
+    "Our custom series of learning activities are designed to educate your employees to perform better on the job. Your learners will be on a path to full competency and integration into company culture. Some companies believe that new employees will learn as they go, on the job, foregoing a new hire training program. While there is plenty of space for on-the-job training, knowing how to train new employees effectively means happier employees and better retention rates."
+   ],
+   "list": [],
+   "summary": "Training is the process of getting learners up to speed with new responsibilities and familiar with company culture."
+  },
+  "/hire-train-and-deploy.html": {
+   "group": "services",
+   "title": "Hire, Train and Deploy",
+   "images": [
+    "/legacy/images/Services/Train and Deploy.jpg"
+   ],
+   "body": [
+    "We introduce talent sourced at the national level to join your workforce trained and skill-ready. We nullify your effort and cut down costs for you by introducing our HTD concept that will replace your manpower for sourcing, training and hiring for your team’s success in the future. Our process to select only the best candidates to suit your requirement is flawless and helps you get the top talent from across India.",
+    "We have developed the \"Hire, Train & Deploy\" model as part of our ongoing commitment to providing cost-effective skilled talents that help our clients deliver world class projects efficiently. This program is specially designed for our valued customers who have special needs for their new staff to be trained in specific areas before they come on board. As one of the world’s leading source of IT professionals, India is under incredible pressure to keep up with growing demand—but all too often the available talent lacks the technical training and soft skills employers need now.",
+    "In a world searching for IT talent, even the most recent university graduates lack practical hands-on skills training that could close the gap between job applicants and job requirements. At the same time, demand is so great that with guidance some individuals are changing careers, reskilling and increasing their earning potential. Partnering with a large IT firm in India, we developed Hire-Train-Deploy, an intensive 40-day boot camp to give ambitious but “not quite qualified” job seekers the skills to succeed."
+   ],
+   "list": [],
+   "summary": "We introduce talent sourced at the national level to join your workforce trained and skill-ready."
+  },
+  "/artificial-intelligence.html": {
+   "group": "insights",
+   "title": "Artificial Intelligence",
+   "images": [
+    "/legacy/images/Insights/Artificial-intelligence.jpg"
+   ],
+   "body": [
+    "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions. The term may also be applied to any machine that exhibits traits associated with a human mind such as learning and problem-solving. The ideal characteristic of artificial intelligence is its ability to rationalize and take actions that have the best chance of achieving a specific goal. When most people hear the term artificial intelligence, the first thing they usually think of is robots. That's because big-budget films and novels weave stories about human-like machines that wreak havoc on Earth. But nothing could be further from the truth. Artificial intelligence is based on the principle that human intelligence can be defined in a way that a machine can easily mimic it and execute tasks, from the most simple to those that are even more complex",
+    "The goals of artificial intelligence include learning, reasoning, and perception. As technology advances, previous benchmarks that defined artificial intelligence become outdated. For example, machines that calculate basic functions or recognize text through optimal character recognition are no longer considered to embody artificial intelligence, since this function is now taken for granted as an inherent computer function. There are a number of different forms of learning as applied to artificial intelligence. The simplest is learning by trial and error. For example, a simple computer program for solving mate-in-one chess problems might try moves at random until mate is found. The program might then store the solution with the position so that the next time the computer encountered the same position it would recall the solution. This simple memorizing of individual items and procedures—known as rote learning—is relatively easy to implement on a computer",
+    "More challenging is the problem of implementing what is called generalization. Generalization involves applying past experience to analogous new situations. For example, a program that learns the past tense of regular English verbs by rote will not be able to produce the past tense of a word such as jump unless it previously had been presented with jumped, whereas a program that is able to generalize can learn the “add ed” rule and so form the past tense of jump based on experience with similar verbs."
+   ],
+   "list": [],
+   "summary": "Artificial intelligence (AI) refers to the simulation of human intelligence in machines that are programmed to think like humans and mimic their actions."
+  },
+  "/blockchain.html": {
+   "group": "insights",
+   "title": "Blockchain",
+   "images": [
+    "/legacy/images/Insights/Blockchain.png"
+   ],
+   "body": [
+    "Blockchain is a specific type of database. It differs from a typical database in the way it stores information; blockchains store data in blocks that are then chained together. Blockchain seems complicated, and it definitely can be, but its core concept is really quite simple. A blockchain is a type of database. To be able to understand blockchain, it helps to first understand what a database actually is. A database is a collection of information that is stored electronically on a computer system. Information, or data, in databases is typically structured in table format to allow for easier searching and filtering for specific information. Large databases achieve this by housing data on servers that are made of powerful computers. These servers can sometimes be built using hundreds or thousands of computers in order to have the computational power and storage capacity necessary for many users to access the database simultaneously. One key difference between a typical database and a blockchain is the way the data is structured.",
+    "A blockchain collects information together in groups, also known as blocks, that hold sets of information. Blocks have certain storage capacities and, when filled, are chained onto the previously filled block, forming a chain of data known as the “blockchain.” All new information that follows that freshly added block is compiled into a newly formed block that will then also be added to the chain once filled. A database structures its data into tables whereas a blockchain, like its name implies, structures its data into chunks (blocks) that are chained together. This makes it so that all blockchains are databases but not all databases are blockchains. This system also inherently makes an irreversible timeline of data when implemented in a decentralized nature. When a block is filled it is set in stone and becomes a part of this timeline. Each block in the chain is given an exact timestamp when it is added to the chain. For the purpose of understanding blockchain, it is instructive to view it in the context of how it has been implemented by Bitcoin. Like a database, Bitcoin needs a collection of computers to store its blockchain.",
+    "For Bitcoin, this blockchain is just a specific type of database that stores every Bitcoin transaction ever made. In Bitcoin’s case, and unlike most databases, these computers are not all under one roof, and each computer or group of computers is operated by a unique individual or group of individuals. Imagine that a company owns a server comprised of 10,000 computers with a database holding all of its client's account information. This company has a warehouse containing all of these computers under one roof and has full control of each of these computers and all the information contained within them. Similarly, Bitcoin consists of thousands of computers, but each computer or group of computers that hold its blockchain is in a different geographic location and they are all operated by separate individuals or groups of people. These computers that makeup Bitcoin’s network are called nodes."
+   ],
+   "list": [],
+   "summary": "Blockchain is a specific type of database. It differs from a typical database in the way it stores information; blockchains store data in blocks that are then chained together."
+  },
+  "/cybersecurity.html": {
+   "group": "insights",
+   "title": "Cybersecurity",
+   "images": [
+    "/legacy/images/Insights/Cyber-Security.jpg"
+   ],
+   "body": [
+    "Cyber security refers to the body of technologies, processes, and practices designed to protect networks, devices, programs, and data from attack, damage, or unauthorized access. Cyber security may also be referred to as information technology security. Cyber security is important because government, military, corporate, financial, and medical organizations collect, process, and store unprecedented amounts of data on computers and other devices. A significant portion of that data can be sensitive information, whether that be intellectual property, financial data, personal information, or other types of data for which unauthorized access or exposure could have negative consequences.",
+    "Organizations transmit sensitive data across networks and to other devices in the course of doing businesses, and cyber security describes the discipline dedicated to protecting that information and the systems used to process or store it.companies and organizations, especially those that are tasked with safeguarding information relating to national security, health, or financial records, need to take steps to protect their sensitive business and personnel information. As early as March 2013, the nation’s top intelligence officials cautioned that cyber attacks and digital spying are the top threat to national security, eclipsing even terrorism. The most difficult challenge in cyber security is the ever-evolving nature of security risks themselves.",
+    "Traditionally, organizations and the government have focused most of their cyber security resources on perimeter security to protect only their most crucial system components and defend against known treats. Today, this approach is insufficient, as the threats advance and change more quickly than organizations can keep up with. As a result, advisory organizations promote more proactive and adaptive approaches to cyber security. The National Cyber Security Alliance, through SafeOnline.org, recommends a top-down approach to cyber security in which corporate management leads the charge in prioritizing cyber security management across all business practices. NCSA advises that companies must be prepared to “respond to the inevitable cyber incident, restore normal operations, and ensure that company assets and the company’s reputation are protected."
+   ],
+   "list": [],
+   "summary": "Cyber security refers to the body of technologies, processes, and practices designed to protect networks, devices, programs, and data from attack, damage, or unauthorized access."
+  },
+  "/cloud-computing.html": {
+   "group": "insights",
+   "title": "Cloud Computing",
+   "images": [
+    "/legacy/images/Insights/Cloud-Computing.jpg"
+   ],
+   "body": [
+    "Cloud computing is the delivery of different services through the Internet. These resources include tools and applications like data storage, servers, databases, networking, and software. Rather than keeping files on a proprietary hard drive or local storage device, cloud-based storage makes it possible to save them to a remote database. As long as an electronic device has access to the web, it has access to the data and the software programs to run it. Cloud computing is a popular option for people and businesses for a number of reasons including cost savings, increased productivity, speed and efficiency, performance, and security. Cloud computing is named as such because the information being accessed is found remotely in the cloud or a virtual space. Companies that provide cloud services enable users to store files and applications on remote servers and then access all the data via the Internet. This means the user is not required to be in a specific place to gain access to it, allowing the user to work remotely",
+    "Cloud computing can be both public and private. Public cloud services provide their services over the Internet for a fee. Private cloud services, on the other hand, only provide services to a certain number of people. These services are a system of networks that supply hosted services. There is also a hybrid option, which combines elements of both the public and private services. There are various types of clouds, each of which is different from the other. Public clouds provide their services on servers and storage on the Internet. These are operated by third-party companies, who handle and control all the hardware, software, and the general infrastructure. Clients access services through accounts that can be accessed by just about anyone. Private clouds are reserved for specific clientele, usually one business or organization. The firm's data service center may host the cloud computing service. Many private cloud computing services are provided on a private network",
+    "Hybrid clouds are, as the name implies, a combination of both public and private services. This type of model allows the user more flexibility and helps optimize the user's infrastructure and security. Cloud-based software offers companies from all sectors a number of benefits, including the ability to use software from any device either via a native app or a browser. As a result, users can carry their files and settings over to other devices in a completely seamless manner. Cloud computing is far more than just accessing files on multiple devices. Thanks to cloud computing services, users can check their email on any computer and even store files using services such as Dropbox and Google Drive 6.7 Cloud computing services also make it possible for users to back up their music, files, and photos, ensuring those files are immediately available in the event of a hard drive crash."
+   ],
+   "list": [],
+   "summary": "Cloud computing is the delivery of different services through the Internet. These resources include tools and applications like data storage, servers, databases, networking, and software."
+  }
+ },
+ "meta": {
+  "/": "Home- Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/index.html": "Home- Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/about-us.html": "About Us - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-hana.html": "Our Expertise - SAP HANA | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-fiori.html": "Our Expertise - SAP Fiori | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-cloud-platform.html": "Our Expertise - SAP Cloud Platform | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-mobility.html": "Our Expertise - SAP Mobility | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/mobile-infrastructure.html": "Our Expertise - Mobile Infrastructure | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-ecc.html": "Our Expertise - SAP ECC | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/sap-hana-analytics.html": "Our Expertise - SAP HANA Analytics | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/consulting-and-support.html": "Our Services - Consulting & Support | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/product-development-engineering.html": "Our Services - Product Development & Engineering | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/bpo-services.html": "Our Services - BPO Services | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/staffing.html": "Our Services - Staffing Services | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/corporate-training.html": "Our Services -Corporate Trainings | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/hire-train-and-deploy.html": "Our Services - Hire, Train and Deploy | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/artificial-intelligence.html": "Insights - Artificial Intelligence | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/blockchain.html": "Insights - Blockchain | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/cybersecurity.html": "Insights - Cybersecurity | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/cloud-computing.html": "Insights - Cloud Computing | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/partnership.html": "Our Expertise - SAP HANA | Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/clients.html": "Clients - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/careers.html": "Careers - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/contact-us.html": "Contact Us - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/our-services.html": "Our Services - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/blog.html": "Blog - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/our-expertise.html": "Our Expertise - Samkhya Technologies Pvt Ltd | Eyeing the future",
+  "/insights.html": "Insights - Samkhya Technologies Pvt Ltd | Eyeing the future"
+ },
+ "linkedin": [
+  [
+   "SAP Fieldglass",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_sap-fieldglass-samkhya-activity-6704043881538953216-69Df"
+  ],
+  [
+   "Corporate training: SAP ABAP on HANA",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_corporatetraining-sapabap-abaponhana-activity-6702489764882337792-Xtyl"
+  ],
+  [
+   "SAP openings: SAP Fiori",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_sapopenings-sapcommunity-sapfiori-activity-6753371996907806720-qKE_"
+  ],
+  [
+   "SAP Basis",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_sapbasis-basis-systems-activity-6682202197184258049-GA0u"
+  ],
+  [
+   "SAP PP and PM",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_sappp-pp-pm-activity-6682202623233277952-TIMY"
+  ],
+  [
+   "SAP SD: sales orders",
+   "https://www.linkedin.com/posts/samkhya-technologies-pvt-ltd_sapsd-sd-salesorders-activity-6681986691881938944-zVsm"
+  ]
+ ]
+}
