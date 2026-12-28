@@ -467,7 +467,7 @@ main:has(> .cta:last-child) + .foot { padding-top: 0; }
 .made-by strong { font-weight: 700; }
 .made-by:hover { transform: translateY(-2px); background: #fff; }
 .made-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(78, 172, 92, 0.22); }
-html.menu-open .made-by { display: none; }
+
 
 /* ---------- Smaller screens ---------- */
 @media (max-width: 1180px) {
@@ -527,3 +527,5 @@ html.menu-open .made-by { display: none; }
   [data-reveal] { opacity: 1; transform: none; }
   .ticker-track { animation: none; }
 }
+
+.made-by { top: calc(var(--head) + 12px); right: 14px; z-index: 1000; display: inline-flex; }
