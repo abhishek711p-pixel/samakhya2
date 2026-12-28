@@ -43,6 +43,10 @@ function App() {
         <Page />
       </main>
       <Footer />
+      <a className="made-by" href="https://anuchaaya-org.vercel.app/" target="_blank" rel="noopener">
+        <span className="made-dot" aria-hidden="true" />
+        Built by <strong>Anuchaaya</strong>
+      </a>
       <div className="wipe" aria-hidden="true">
         <svg viewBox="0 0 83 100" preserveAspectRatio="none">
           <path d="M0 0H60L83 50 60 100H0Z" />

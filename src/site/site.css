@@ -456,6 +456,19 @@ main:has(> .cta:last-child) + .foot { padding-top: 0; }
 .map-box { padding-bottom: clamp(60px, 8vw, 110px); }
 .map-box iframe { width: 100%; height: clamp(320px, 45vw, 480px); border: 0; border-radius: 24px; display: block; filter: grayscale(0.4) contrast(1.05); }
 
+/* ---------- Credit badge: always visible, top right under the header ---------- */
+.made-by {
+  position: fixed; z-index: 45; top: calc(var(--head) + 12px); right: var(--gut);
+  display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px 7px 11px; border-radius: 999px;
+  font: 500 12.5px/1 var(--font); letter-spacing: -0.005em; color: var(--ink); text-decoration: none;
+  background: color-mix(in srgb, #fff 78%, transparent); border: 1px solid var(--line); backdrop-filter: blur(10px);
+  box-shadow: 0 6px 18px -10px rgba(0, 0, 0, 0.35); transition: transform 0.3s var(--ease), background 0.2s;
+}
+.made-by strong { font-weight: 700; }
+.made-by:hover { transform: translateY(-2px); background: #fff; }
+.made-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 3px rgba(78, 172, 92, 0.22); }
+html.menu-open .made-by { display: none; }
+
 /* ---------- Smaller screens ---------- */
 @media (max-width: 1180px) {
   .links, .talk { display: none; }
